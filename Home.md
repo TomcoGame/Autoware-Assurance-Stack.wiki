@@ -37,8 +37,8 @@ leaves the upstream content as it is and adds the assurance work products in
 | Assurance state | Before G0: hazard analysis draft |
 | Work products in the register | 91 (10 draft, 81 skeleton) |
 | Work products approved or baselined | 0 |
-| Decisions waiting on the safety authority | 2 open |
-| Decisions applied | 19 |
+| Decisions waiting on the safety authority | 0 open |
+| Decisions applied | 21 |
 | Safety case claims | 0 |
 | Evidence items | 0 |
 | Open defeaters | 0 |
