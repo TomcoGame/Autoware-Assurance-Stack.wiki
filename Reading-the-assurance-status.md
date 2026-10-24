@@ -14,8 +14,8 @@ The same values as text, taken from [`assurance/README.md`](https://github.com/T
 | Assurance state | Before G0: hazard analysis draft |
 | Work products in the register | 91 (22 draft, 69 skeleton) |
 | Work products approved or baselined | 0 |
-| Decisions waiting on the safety authority | 2 open |
-| Decisions applied | 30 |
+| Decisions waiting on the safety authority | 0 open |
+| Decisions applied | 32 |
 | Safety case claims | 0 |
 | Evidence items | 0 |
 | Open defeaters | 0 |
