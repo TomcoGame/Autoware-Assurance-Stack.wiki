@@ -40,9 +40,9 @@ leaves the upstream content as it is and adds the assurance work products in
 | Indicator | Value |
 |---|---|
 | Assurance state | Before G0: hazard analysis draft |
-| Work products in the register | 91 (22 draft, 69 skeleton) |
+| Work products in the register | 91 (23 draft, 68 skeleton) |
 | Work products approved or baselined | 0 |
-| Decisions waiting on the safety authority | 0 open |
+| Decisions waiting on the safety authority | 1 open |
 | Decisions applied | 32 |
 | Safety case claims | 0 |
 | Evidence items | 0 |
