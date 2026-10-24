@@ -12,9 +12,9 @@ The same values as text, taken from [`assurance/README.md`](https://github.com/T
 | Indicator | Value |
 |---|---|
 | Assurance state | Before G0: hazard analysis draft |
-| Work products in the register | 91 (21 draft, 70 skeleton) |
+| Work products in the register | 91 (22 draft, 69 skeleton) |
 | Work products approved or baselined | 0 |
-| Decisions waiting on the safety authority | 1 open |
+| Decisions waiting on the safety authority | 2 open |
 | Decisions applied | 30 |
 | Safety case claims | 0 |
 | Evidence items | 0 |
