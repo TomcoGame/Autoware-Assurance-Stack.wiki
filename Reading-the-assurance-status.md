@@ -48,7 +48,7 @@ product can get while no approver is named
 
 Generated work products carry a one-line summary, computed by their generator. At the time this wiki was built:
 
-- Hazard analysis ([WP-C-03](https://github.com/TomcoGame/Autoware-Assurance-Stack/blob/main/assurance/02-concept/WP-C-03-hara.md)): 10 operational situations, 10 hazards, 19 hazardous events (3 B, 8 C, 8 D), 9 safety goals (3 ASIL C, 6 ASIL D).
+- Hazard analysis ([WP-C-03](https://github.com/TomcoGame/Autoware-Assurance-Stack/blob/main/assurance/02-concept/WP-C-03-hara.md)): 5400 rated rows (every safety-related function and malfunction pair in every situation and condition; 3828 hazardous, 3403 of them ASIL A or above), 20 operational situations, 10 hazards, 19 named hazardous events (3 B, 8 C, 8 D), 9 safety goals (3 ASIL C, 6 ASIL D).
 - Functional safety concept ([WP-C-04](https://github.com/TomcoGame/Autoware-Assurance-Stack/blob/main/assurance/02-concept/WP-C-04-functional-safety-concept.md)): 39 functional safety requirements for 9 safety goals: 34 rated, 5 QM supporting the nominal function. 9 elements, 3 of them in the item. No requirement waits on a decision.
 
 These are drafts at independence level I0: every rating and ASIL is the safety authority's to accept, and the HARA
