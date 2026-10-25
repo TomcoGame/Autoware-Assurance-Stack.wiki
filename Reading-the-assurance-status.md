@@ -20,6 +20,12 @@ The same values as text, taken from [`assurance/README.md`](https://github.com/T
 | Evidence items | 0 |
 | Open defeaters | 0 |
 
+## Where the project is on the road to driverless operation
+
+![The road to driverless operation: the robotaxi on a road with seven gate posts, G0 to G6, standing at the project's current position. Under each gate, its exit criterion from WP-M-00 §2 and how many of the work products it needs are approved and drafted.](https://github.com/TomcoGame/Autoware-Assurance-Stack/raw/main/tools/readme/figures/gates.svg)
+
+*Illustration. Gate criteria from WP-M-00 §2, counts from the register, the current state from the dashboard; drawn by [`figures.py`](https://github.com/TomcoGame/Autoware-Assurance-Stack/blob/main/tools/readme/figures.py).*
+
 ## Where each value comes from
 
 | Value | Source | Rule |

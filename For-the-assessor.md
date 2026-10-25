@@ -20,6 +20,12 @@ deferred (DQ-004) and is asked again as DQ-007 before the HARA confirmation revi
 | The concept phase | [WP-C-01](https://github.com/TomcoGame/Autoware-Assurance-Stack/blob/main/assurance/02-concept/WP-C-01-item-definition.md) item definition, [WP-C-02](https://github.com/TomcoGame/Autoware-Assurance-Stack/blob/main/assurance/02-concept/WP-C-02-odd-and-intended-functionality.md) ODD, [WP-C-03](https://github.com/TomcoGame/Autoware-Assurance-Stack/blob/main/assurance/02-concept/WP-C-03-hara.md) HARA, [WP-C-04](https://github.com/TomcoGame/Autoware-Assurance-Stack/blob/main/assurance/02-concept/WP-C-04-functional-safety-concept.md) FSC |
 | The safety case records and their rules | [`assurance/case/`](https://github.com/TomcoGame/Autoware-Assurance-Stack/blob/main/assurance/case/README.md) |
 
+## The safety goals in pictures
+
+![The nine safety goals: one small scene of the robotaxi per safety goal of WP-C-03, drawn as the situation going wrong (unintended acceleration, braking too little, unintended hard braking, drifting out of the planned path, moving off from standstill, entering against right of way, failing to reach a minimal risk condition, acting on stale remote commands, signalling the wrong manoeuvre), each with its ASIL and safe state.](https://github.com/TomcoGame/Autoware-Assurance-Stack/raw/main/tools/readme/figures/safety-goals.svg)
+
+*Illustration. Labels read from the work products by [`figures.py`](https://github.com/TomcoGame/Autoware-Assurance-Stack/blob/main/tools/readme/figures.py); vehicle models CC BY 4.0, see [credits](https://github.com/TomcoGame/Autoware-Assurance-Stack/blob/main/tools/readme/models/CREDITS.md).*
+
 ## How to trace a value to its source
 
 - **Ratings and ASILs** are not typed. They are kept in [`hara.yaml`](https://github.com/TomcoGame/Autoware-Assurance-Stack/blob/main/assurance/02-concept/hara/hara.yaml);
